@@ -1,0 +1,30 @@
+{
+  "name": "همراه من | مدیریت زندگی و دفتر وکالت",
+  "short_name": "همراه من",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#f8f7f2",
+  "theme_color": "#0fa2a9",
+  "description": "دستیار جامع مدیریت زندگی، کارها، اهداف، روتین‌ها و دفتر وکالت",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

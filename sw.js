@@ -1,4 +1,4 @@
-const CACHE_NAME = "hamrah-man-shell-v5";
+const CACHE_NAME = "hamrah-man-shell-v6";
 
 const APP_SHELL = [
   "./",
